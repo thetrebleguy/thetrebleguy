@@ -1,4 +1,4 @@
-![Transit Line Banner]()
+![Transit Line Banner](./assets/banner1.jpg)
 <div align="center">
     <h1>thetrebleguy</h1>
     <p>i love public transportation, and i do coding, allegedly ¯\_(ツ)_/¯</p>
@@ -6,7 +6,7 @@
 
 ---
 
-<h2 align="center">Tools</h2>
+<h3 align="center">Tools</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
@@ -21,27 +21,45 @@
 
 ---
 
-<div align="center">
-  <h2 align="center">Projects</h2>
-  <p>So, this is where i craft my shenanigans into something that <em>supposedly</em> help people</p>
-  
-  > **[Kopintar](https://github.com/thetrebleguy/Kopintar)** · `Python` `TypeScript` `FastAPI` `PostgreSQL` 
-  > AI focus assistant with an 8-bit desktop UI, LinUCB audio recommender, and dynamic RAG quizzes.
+<h3 align="center">Projects</h3>
+<p align="center">So, this is where i craft my shenanigans into something that <em>supposedly</em> help people</p>
 
-  > **[Hubbit](https://github.com/thetrebleguy/Hubbit)** · `React`  
-  > AI companionship, focus tools, and progress analytics in one cozy study space.
+<div align="left">  
+  <p>
+    <strong><a href="https://github.com/thetrebleguy/Kopintar">Kopintar</a></strong>
+    &nbsp;·&nbsp; <code>Python</code> <code>TypeScript</code> <code>FastAPI</code> <code>PostgreSQL</code><br/>
+    AI focus assistant with an 8-bit desktop UI, LinUCB audio recommender, and dynamic RAG quizzes.
+  </p>
 
-  > **[Affili.io](https://github.com/thetrebleguy/Affili.io)** · `Python`  
-  > Assistant helping TikTok creators publish videos based on current market trends.
+  <hr/>
 
-  > **[RedLine](https://github.com/thetrebleguy/RedLine)** · `Flutter` · `FastAPI`  
-  > Student–mentor CV review platform with PDF uploads and real-time chat.
-  </div>
+  <p>
+    <strong><a href="https://github.com/thetrebleguy/Hubbit">Hubbit</a></strong>
+    &nbsp;·&nbsp; <code>React</code><br/>
+    AI companionship, focus tools, and progress analytics in one cozy study space.
+  </p>
+
+  <hr/>
+
+  <p>
+    <strong><a href="https://github.com/thetrebleguy/Affili.io">Affili.io</a></strong>
+    &nbsp;·&nbsp; <code>Python</code><br/>
+    Assistant helping TikTok creators publish videos based on current market trends.
+  </p>
+
+  <hr/>
+
+  <p>
+    <strong><a href="https://github.com/thetrebleguy/RedLine">RedLine</a></strong>
+    &nbsp;·&nbsp; <code>Flutter</code> <code>FastAPI</code><br/>
+    Student to mentor CV review platform with PDF uploads and real-time chat.
+  </p>
+</div>
 
 ---
 
 <div align="center">
-  <h2 align="center">Other metrics 👀</h2>
+  <h3 align="center">Other metrics 👀</h3>
   <p>statistics, best way to describe it perhaps</p>
 </div>
 
